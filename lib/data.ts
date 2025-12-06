@@ -1,0 +1,86 @@
+// Data structure for all sectors, fields, and digital business categories
+
+export const CATEGORIES = {
+  sectors: {
+    label: "Global Economic Sectors",
+    icon: "🏭",
+    items: [
+      { id: "agriculture", name: "Agriculture", description: "Farming, crop production, and agricultural services" },
+      { id: "forestry", name: "Forestry", description: "Forest management and timber production" },
+      { id: "fishing", name: "Fishing", description: "Commercial and sustainable fishing practices" },
+      { id: "aquaculture", name: "Aquaculture", description: "Fish and aquatic animal farming" },
+      { id: "mining", name: "Mining", description: "Extraction of minerals and resources" },
+      { id: "oil-gas", name: "Oil and Gas", description: "Fossil fuel extraction and processing" },
+      { id: "renewable-energy", name: "Renewable Energy", description: "Solar, wind, hydro, and clean energy" },
+      { id: "manufacturing", name: "Manufacturing", description: "Industrial production and processing" },
+      { id: "automotive", name: "Automotive", description: "Vehicle design, manufacturing, and services" },
+      { id: "aerospace", name: "Aerospace", description: "Aircraft and spacecraft production" },
+      { id: "electronics", name: "Electronics", description: "Electronic components and devices" },
+      { id: "it", name: "Information Technology", description: "Software, cloud, and digital solutions" },
+      { id: "finance", name: "Finance", description: "Banking, investment, and financial services" },
+      { id: "retail", name: "Retail", description: "E-commerce and retail businesses" },
+      { id: "logistics", name: "Logistics & Transportation", description: "Shipping, freight, and supply chain" },
+      { id: "hospitality", name: "Hospitality", description: "Hotels, restaurants, and tourism" },
+      { id: "media", name: "Media & Entertainment", description: "Film, music, gaming, and content" },
+      { id: "marketing", name: "Marketing & Advertising", description: "Digital and traditional marketing" },
+      { id: "professional-services", name: "Professional Services", description: "Legal, consulting, and accounting" },
+      { id: "telecommunications", name: "Telecommunications", description: "Mobile networks and ISPs" },
+      { id: "healthcare", name: "Healthcare", description: "Medical services and pharmaceuticals" },
+      { id: "education", name: "Education", description: "Schools, universities, and edtech" },
+      { id: "construction", name: "Construction", description: "Infrastructure and real estate development" },
+    ],
+  },
+  digital: {
+    label: "Digital & Online Business",
+    icon: "💻",
+    items: [
+      { id: "content-creation", name: "Content Creation", description: "YouTube, blogging, podcasting" },
+      { id: "digital-marketing", name: "Digital Marketing", description: "SEO, SEM, social media marketing" },
+      { id: "freelancing", name: "Freelancing", description: "Web development, design, writing" },
+      { id: "ecommerce", name: "E-commerce", description: "Dropshipping, print on demand, FBA" },
+      { id: "trading", name: "Trading & Investment", description: "Stock, crypto, forex trading" },
+      { id: "creator-economy", name: "Creator Economy", description: "Courses, coaching, memberships" },
+      { id: "web3", name: "Web3 & Blockchain", description: "Crypto, NFTs, smart contracts" },
+      { id: "saas", name: "SaaS", description: "Software products and automation tools" },
+    ],
+  },
+  fields: {
+    label: "Fields of Study",
+    icon: "📚",
+    items: [
+      { id: "mathematics", name: "Mathematics", description: "Pure and applied mathematics" },
+      { id: "computer-science", name: "Computer Science", description: "Programming, AI, algorithms" },
+      { id: "physics", name: "Physics", description: "Classical and modern physics" },
+      { id: "chemistry", name: "Chemistry", description: "Organic, inorganic, and analytical chemistry" },
+      { id: "biology", name: "Biology", description: "Genetics, botany, zoology" },
+      { id: "engineering", name: "Engineering", description: "Mechanical, electrical, civil engineering" },
+      { id: "medicine", name: "Medicine", description: "Medical sciences and healthcare" },
+      { id: "business", name: "Business & Management", description: "MBA, finance, entrepreneurship" },
+      { id: "psychology", name: "Psychology", description: "Cognitive, behavioral, clinical psychology" },
+      { id: "sociology", name: "Sociology", description: "Social sciences and cultural studies" },
+      { id: "law", name: "Law", description: "Legal studies and jurisprudence" },
+      { id: "history", name: "History", description: "World history and cultural history" },
+      { id: "philosophy", name: "Philosophy", description: "Ethics, metaphysics, logic" },
+      { id: "literature", name: "Literature", description: "Creative writing and literary studies" },
+      { id: "arts", name: "Arts & Design", description: "Fine arts, graphic design, UX design" },
+      { id: "education", name: "Education", description: "Pedagogy and educational technology" },
+      { id: "environmental-science", name: "Environmental Science", description: "Ecology and sustainability" },
+    ],
+  },
+}
+
+export const LEARNING_RESOURCES = [
+  { id: "video", category: "Video Based", name: "YouTube Playlists & Courses", icon: "🎥" },
+  { id: "courses", category: "Course Based", name: "MOOCs & Bootcamps", icon: "📖" },
+  { id: "reading", category: "Reading Based", name: "Books & Documentation", icon: "📰" },
+  { id: "interactive", category: "Interactive Learning", name: "Coding Challenges & Labs", icon: "🎮" },
+  { id: "practice", category: "Practice Based", name: "Practice Tests & Competitions", icon: "✏️" },
+  { id: "community", category: "Community", name: "Forums & Mentorship", icon: "👥" },
+  { id: "hands-on", category: "Hands On", name: "Internships & Open Source", icon: "🛠️" },
+  { id: "audio", category: "Audio Based", name: "Podcasts & Audiobooks", icon: "🎧" },
+  { id: "visual", category: "Visual Learning", name: "Infographics & Animations", icon: "🎨" },
+  { id: "tools", category: "Tools & Technology", name: "Software & Frameworks", icon: "⚙️" },
+]
+
+export type Category = "sectors" | "digital" | "fields"
+export type CategoryItem = (typeof CATEGORIES.sectors.items)[0]
